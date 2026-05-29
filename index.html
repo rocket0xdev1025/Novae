@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio — Gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Fixed background layer — same image spans the full page -->
+    <div class="page-bg" aria-hidden="true"></div>
+
+    <!-- ============ NAVIGATION ============ -->
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" class="nav-logo">Novae</a>
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="nav-burger" id="navBurger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- ============ SECTION 1 — HOME ============ -->
+    <section class="section section-home" id="home">
+      <img
+        src="images/Glava.jpg"
+        alt=""
+        class="home-bg-img"
+        aria-hidden="true"
+      />
+      <div class="home-content">
+        <p class="home-eyebrow">Welcome to</p>
+        <h1 class="home-title">Novae</h1>
+        <p class="home-subtitle">
+          A quiet yet infinite force capable of creating light from emptiness.
+        </p>
+        <a href="#gallery" class="home-cta">Explore Gallery</a>
+      </div>
+      <div class="scroll-indicator" aria-hidden="true">
+        <span class="scroll-arrow">&#8595;</span>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- ========== DIVIDER ========== -->
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <!-- ============ SECTION 2 — GALLERY ============ -->
+    <section class="section section-gallery" id="gallery">
+      <!-- Image + overlay wrapper — overlay is % of the image -->
+      <div class="hero-img-wrap">
+        <img src="images/girl_holding_phone.png" alt="Woman holding phone" />
+
+        <!-- Interactive phone screen overlay -->
+        <button
+          class="phone-screen"
+          id="phoneScreen"
+          aria-label="Open gallery — hover to browse, click to expand"
+        >
+          <div class="screen-viewport" id="viewport">
+            <!-- Lock screen overlay -->
+            <div class="lock-screen" id="lockScreen">
+              <div class="lock-time" id="lockTime">12:00</div>
+              <div class="lock-date" id="lockDate">Wednesday, February 12</div>
+              <div class="lock-swipe">
+                <span class="lock-swipe-arrow">&#8593;</span>
+                <span>Swipe up to unlock</span>
+              </div>
+            </div>
+
+            <div class="screen-track" id="track">
+              <img class="slide" src="images/img1.jpg" alt="Project 1" />
+              <img class="slide" src="images/img2.jpg" alt="Project 2" />
+              <img class="slide" src="images/img3.jpg" alt="Project 3" />
+              <img class="slide" src="images/img4.jpg" alt="Project 4" />
+              <img class="slide" src="images/img5.jpg" alt="Project 5" />
+              <img class="slide" src="images/img6.jpg" alt="Project 6" />
+              <img class="slide" src="images/img7.jpg" alt="Project 7" />
+              <img class="slide" src="images/img8.jpg" alt="Project 8" />
+              <img class="slide" src="images/img9.jpg" alt="Project 9" />
+              <img class="slide" src="images/img10.jpg" alt="Project 10" />
+              <img class="slide" src="images/img11.jpg" alt="Project 11" />
+            </div>
+          </div>
+
+          <!-- Inline dot indicators -->
+          <div class="screen-dots" id="screenDots"></div>
+        </button>
+      </div>
+      <!-- /.hero-img-wrap -->
+
+      <!-- Title overlay — top left -->
+      <h2 class="story-title" id="storyTitle">This is how I grew up</h2>
+
+      <!-- Description overlay — right side -->
+      <div class="story-body" id="storyBody">
+        <p>
+          When the Universe was still a chaotic swirl of light and darkness, a
+          single spark refused to fade - and from it, Novae was born.
+        </p>
+        <p>
+          Her body formed from stardust and crystalline light, and from her very
+          first breath, galaxies were reflected in her eyes.
+        </p>
+        <p>
+          They say she emerged at the precise moment the cosmos needed a
+          guardian to balance destruction and creation.
+        </p>
+        <p>
+          With every breath she takes, new constellations awaken, and every
+          movement leaves a luminous trail across the void.
+        </p>
+        <p>
+          Since then, Novae has become the living heart of celestial energy - a
+          quiet yet infinite force capable of creating light from emptiness.
+        </p>
+      </div>
+
+      <!-- Hint tooltip -->
+      <div class="hint" id="hint">
+        Unlock the phone &bull; Hover to browse &bull; Click to expand
+      </div>
+    </section>
+
+    <!-- ========== DIVIDER ========== -->
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <!-- ============ SECTION 3 — CONTACT ============ -->
+    <section class="section section-contact" id="contact">
+      <img
+        src="images/spider.jpg"
+        alt=""
+        class="contact-bg-img"
+        aria-hidden="true"
+      />
+
+      <div class="contact-content">
+        <h2 class="contact-title">How to find Novae</h2>
+
+        <p class="contact-subtitle">
+          Follow the project and stay connected.
+        </p>
+
+        <div class="contact-links">
+          <a href="https://t.me/novaelight" class="contact-cta">Telegram</a>
+          <a href="https://x.com/novaelight" class="contact-cta">Twitter / X</a>
+          <a href="https://pump.fun/58362FRym37k1j8H42hDxnEJLRRegbvBxkiBNq1wpump" class="contact-cta">Pump.fun</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPANDED MODAL ============ -->
+    <div class="modal" id="modal" aria-hidden="true">
+      <div class="modal-backdrop" id="backdrop"></div>
+
+      <div
+        class="modal-content"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Project Gallery"
+      >
+        <div class="modal-notch"></div>
+
+        <button class="close-btn" id="closeBtn" aria-label="Close gallery">
+          &#x2715;
+        </button>
+        <div class="slide-counter" id="slideCounter">1 / 11</div>
+
+        <div class="modal-viewport" id="modalViewport">
+          <div class="modal-track" id="modalTrack">
+            <img class="slide" src="images/img1.jpg" alt="Project 1" />
+            <img class="slide" src="images/img2.jpg" alt="Project 2" />
+            <img class="slide" src="images/img3.jpg" alt="Project 3" />
+            <img class="slide" src="images/img4.jpg" alt="Project 4" />
+            <img class="slide" src="images/img5.jpg" alt="Project 5" />
+            <img class="slide" src="images/img6.jpg" alt="Project 6" />
+            <img class="slide" src="images/img7.jpg" alt="Project 7" />
+            <img class="slide" src="images/img8.jpg" alt="Project 8" />
+            <img class="slide" src="images/img9.jpg" alt="Project 9" />
+            <img class="slide" src="images/img10.jpg" alt="Project 10" />
+            <img class="slide" src="images/img11.jpg" alt="Project 11" />
+          </div>
+        </div>
+
+        <!-- Navigation arrows -->
+        <button
+          class="nav-arrow nav-prev"
+          id="prevBtn"
+          aria-label="Previous slide"
+        >
+          &#8592;
+        </button>
+        <button class="nav-arrow nav-next" id="nextBtn" aria-label="Next slide">
+          &#8594;
+        </button>
+
+        <!-- Modal dot indicators -->
+        <div class="modal-dots" id="modalDots"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
